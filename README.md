@@ -32,7 +32,7 @@ It finishes with a **Power BI command center** that turns every result into a de
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/kpis-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="docs/assets/kpis-light.svg">
-  <img alt="Headline results: 935 jobs lost a day; 52.8% of partner time idle; 91% of lost jobs flagged a week ahead; repositioning cuts lost jobs 13% at no cost; break-even job value ₹19.5; bonuses cost ₹43–55 per job won back." src="docs/assets/kpis-dark.svg" width="100%">
+  <img alt="Headline results: 935 jobs lost a day; 52.8% of partner time idle; 91% of lost jobs flagged a week ahead; repositioning cuts lost jobs 13% with no measurable change in contribution; break-even job value ₹19.5; bonuses cost ₹43–55 per job won back." src="docs/assets/kpis-dark.svg" width="100%">
 </picture>
 
 ---
@@ -77,7 +77,7 @@ zone-hours, and those hold **91%** of the jobs later lost.
 <td width="50%" valign="top">
 
 ### 🚚 Moving partners is a service lever
-Hourly repositioning cuts lost jobs by **13% at no measurable cost** (+0.06% contribution, 95% range spans zero).
+Hourly repositioning cuts lost jobs by **13% with no measurable change in contribution** (+0.06%, 95% range spans zero).
 A service-first setting cuts them by **24%** for about **₹17 per extra job**.
 
 <sub>Evidence → [Phase 10](10_Optimization)</sub>
@@ -152,7 +152,7 @@ days, below about **₹25 per partner-hour**: a surge tool, not a programme.
 **What to do on Monday**
 
 1. 🔮 **Forecast shortages a week ahead.** The warning list is short and catches most of the lost demand.
-2. 🚚 **Run profit repositioning every day.** It serves more customers at no net cost.
+2. 🚚 **Run profit repositioning every day.** It serves more customers with no measurable change in contribution.
 3. ⚖️ **Switch to service-first** if one completed job is worth more than **₹19.5** to the business. That value
    is a business judgement, so the Policy Simulator makes it a slider.
 4. 🌧️ **Use bonuses only as a surge tool** on rain and festival days, below the break-even bonus.
@@ -216,7 +216,7 @@ flowchart TB
 | 🛵 | [**07** Supply intelligence](07_Supply_Intelligence) | Where is supply, and why idle? | Partners idle 52.8%; supply follows the commute |
 | 🌡️ | [**08** Supply–demand imbalance](08_Supply_Demand_Imbalance) | What kind of shortage is it? | 72% fixable by moving partners ahead of time |
 | 🔮 | [**09** Forecasting](09_Forecasting) | Can shortages be seen coming? | 31% better than benchmark; 91% of losses flagged |
-| 🚚 | [**10** Optimization](10_Optimization) | Does moving partners pay? | −13% lost jobs at no cost; a service lever |
+| 🚚 | [**10** Optimization](10_Optimization) | Does moving partners pay? | −13% lost jobs, no measurable change in contribution; a service lever |
 | 💸 | [**11** Incentive economics](11_Incentive_Economics) | When does paying partners pay? | Only as a surge tool, below about ₹25 an hour |
 | 🖥️ | [**12** Power BI command center](12_PowerBI) | What should an executive do? | 10 interactive pages and a zone playbook |
 
