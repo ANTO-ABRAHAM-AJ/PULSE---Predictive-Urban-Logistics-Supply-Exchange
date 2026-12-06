@@ -56,7 +56,7 @@ problem, not a capacity problem, and it changes which fix is worth paying for.
 <tr>
 <td width="50%" valign="top">
 
-### 🧭 It is a timing problem
+### 🧭 It is a positioning problem
 **72%** of lost jobs happen where the neighbourhood is short but **the city has spare partners**. Only 22% need more
 partners online. Office zones hold 47% of partners at 09:00 and 3% at 19:00.
 
