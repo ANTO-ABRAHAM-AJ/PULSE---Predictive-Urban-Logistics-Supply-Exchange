@@ -34,7 +34,7 @@ zone while partners sit idle a few kilometres away.
 | Ride requests completed | 71.9% | More than 1 ride in 4 fails; food is much better at 93.7% |
 | Jobs lost because no partner could arrive in time | 935 per day | Each one is lost revenue and a customer who may not return |
 | Partner time spent idle | 52.8% | Partners are paid per job, so idle time is lost earnings and a reason to leave the platform |
-| Platform revenue per day | ₹3,37,205 | At ₹40.79 per completed job, the lost jobs are worth about ₹38,000 a day, roughly 11% of revenue |
+| Platform revenue per day | ₹3,37,205 | Valuing lost rides at ₹27.15 and lost food orders at ₹48.83 (each service's revenue per completed job), the lost jobs are worth about ₹28,000 a day, roughly 8% of revenue |
 | Office-zone ride completion, weekday evenings | about 21% | The worst failures cluster in predictable places and hours |
 
 Low completion and high idle time **at the same moment** is the signature of a
