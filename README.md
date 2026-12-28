@@ -78,7 +78,7 @@ zone-hours, and those hold **91%** of the jobs later lost.
 
 ### 🚚 Moving partners is a service lever
 Hourly repositioning cuts lost jobs by **13% with no measurable change in contribution** (+0.06%, 95% range spans zero).
-A service-first setting cuts them by **24%** for about **₹17 per extra job**.
+A service-first setting cuts them by **24%** for about **₹17 per lost job won back** (₹19.5 per extra completed job; some won-back customers still cancel).
 
 <sub>Evidence → [Phase 10](10_Optimization)</sub>
 
@@ -146,7 +146,7 @@ days, below about **₹25 per partner-hour**: a surge tool, not a programme.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/lever-ladder-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="docs/assets/lever-ladder-light.svg">
-  <img alt="The lever ladder: profit repositioning wins back 13% of lost jobs for free; service repositioning 23.9% at ₹16.8 per extra job; bonuses 34–50% at ₹43–55 per extra job." src="docs/assets/lever-ladder-dark.svg" width="100%">
+  <img alt="The lever ladder: profit repositioning wins back 13% of lost jobs for free; service repositioning 23.9% at ₹16.8 per lost job won back; bonuses 34–50% at ₹43–55 per extra job." src="docs/assets/lever-ladder-dark.svg" width="100%">
 </picture>
 
 **What to do on Monday**
