@@ -63,7 +63,7 @@ Plain-language meanings of the terms used across PULSE. Exact formulas are in
 | Term | Meaning | Where |
 |---|---|---|
 | **Week-ahead forecast** | A forecast of each zone-hour made a full week in advance | Phase 9 |
-| **History / validation / holdout weeks** | Weeks 1–8 to learn, weeks 9–12 to choose settings, weeks 13–16 to test once | Phase 9, 10 |
+| **History / validation / holdout weeks** | Phase 9 forecasts train on all 12 history weeks; Phase 10 policy tuning learns on weeks 1–8 and chooses settings on weeks 9–12; weeks 13–16 are tested once | Phase 9, 10 |
 | **Seasonal naive** | The benchmark: same hour last week | Phase 9 |
 | **GBM + rain** | The chosen model: gradient boosting with calendar and rain features | Phase 9 |
 | **WAPE** | Total absolute error ÷ total actual; used instead of MAPE because many zone-hours have zero demand | KPI Dictionary §7 |
