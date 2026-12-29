@@ -40,7 +40,7 @@ It finishes with a **Power BI command center** that turns every result into a de
 ## The problem
 
 Every evening, customers in Bengaluru's office zones ask for rides and **no partner can reach them in 20 minutes**.
-At the same moment, **more than half of all partner time is idle**, a few kilometres away. Partners start where
+Across the day, **more than half of all partner time is idle** (52.8%), and even at the evening peaks a third to half sits idle a few kilometres away. Partners start where
 they live and drift with the jobs they take, so supply ends up following *yesterday's* demand, not the next hour's.
 
 **The marketplace has enough partners. They are in the wrong place at the wrong time.** That is a distribution
@@ -66,7 +66,7 @@ partners online. Office zones hold 47% of partners at 09:00 and 3% at 19:00.
 <td width="50%" valign="top">
 
 ### 🔮 It can be seen a week ahead
-A rain-aware gradient-boosting forecast beats the seasonal benchmark by **31%**. Its warnings flag **29%** of
+A rain-aware gradient-boosting forecast beats the seasonal benchmark by **31%** (26% without rain data). The calendar-only version's warnings flag **29%** of
 zone-hours, and those hold **91%** of the jobs later lost.
 
 <sub>Evidence → [Phase 9](09_Forecasting)</sub>
@@ -214,7 +214,7 @@ flowchart TB
 | 📊 | [**05** Marketplace performance](05_Marketplace_Analytics) | How is the marketplace doing today? | Rides 71.9% completed, food 93.7% |
 | 🗺️ | [**06** Demand intelligence](06_Demand_Intelligence) | Where and when is demand? | Commute rides, mealtime food; rain adds 22.8% |
 | 🛵 | [**07** Supply intelligence](07_Supply_Intelligence) | Where is supply, and why idle? | Partners idle 52.8%; supply follows the commute |
-| 🌡️ | [**08** Supply–demand imbalance](08_Supply_Demand_Imbalance) | What kind of shortage is it? | 72% fixable by moving partners ahead of time |
+| 🌡️ | [**08** Supply–demand imbalance](08_Supply_Demand_Imbalance) | What kind of shortage is it? | 72% of lost jobs are a positioning problem, not a shortage |
 | 🔮 | [**09** Forecasting](09_Forecasting) | Can shortages be seen coming? | 31% better than benchmark; 91% of losses flagged |
 | 🚚 | [**10** Optimization](10_Optimization) | Does moving partners pay? | −13% lost jobs, no measurable change in contribution; a service lever |
 | 💸 | [**11** Incentive economics](11_Incentive_Economics) | When does paying partners pay? | Only as a surge tool, below about ₹25 an hour |
