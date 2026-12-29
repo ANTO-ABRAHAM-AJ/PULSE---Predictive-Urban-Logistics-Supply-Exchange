@@ -22,5 +22,5 @@ Phases 2–12.
 
 PULSE has enough partners overall but not in the right place at the right
 time: shortages can be forecast a week ahead, repositioning recovers 13% of
-lost jobs at no net cost, and bonuses pay only as a surge tool on rain and
+lost jobs at no net cost, and bonuses make most sense as a surge tool, with the highest break-even on rain and
 festival days.

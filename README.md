@@ -86,8 +86,8 @@ A service-first setting cuts them by **24%** for about **₹17 per lost job won 
 <td width="50%" valign="top">
 
 ### 💸 Standing bonuses do not pay
-Guaranteed-hour bonuses win back the most jobs but cost **₹43–55 each**. They pay only on rain and festival
-days, below about **₹25 per partner-hour**: a surge tool, not a programme.
+Guaranteed-hour bonuses win back the most jobs but cost **₹43–55 each**. Their break-even is highest on rain and festival
+days, about **₹25 per partner-hour** (₹16 on a normal day): a surge tool, not a programme.
 
 <sub>Evidence → [Phase 11](11_Incentive_Economics)</sub>
 
