@@ -243,7 +243,7 @@ programmes at ₹40–80 do not pay: use bonuses as a surge tool.
 
 | Visual | Fields | Settings |
 |---|---|---|
-| Card (new), 3 cards (the lever ladder) | `[Ladder Profit Uplift per Day]` "1 · Profit repositioning: contribution per day"; `[Ladder Service Cost per Job]` "2 · Service repositioning: ₹ per job won back"; `[Ladder Bonus Cost per Job]` "3 · ₹60 bonus: ₹ per job won back" | Arrow shapes between cards; accent colours teal, orange, purple; expected +₹205, ₹16.8, ₹43.1 |
+| Card (new), 3 cards (the lever ladder) | `[Ladder Profit Uplift per Day]` "1 · Profit repositioning: no measurable change"; `[Ladder Service Cost per Job]` "2 · Service repositioning: ₹ per job won back"; `[Ladder Bonus Cost per Job]` "3 · ₹60 bonus: ₹ per job won back" | Arrow shapes between cards; accent colours teal, orange, purple; expected +₹205, ₹16.8, ₹43.1 |
 | Table (the playbook) | `Dim_Zone[zone_label]`, `Dim_Zone[zone_type]`, `[Lost Jobs per Day]`, `[Reposition-Ahead Share of Lost %]`, `[Citywide Share of Lost %]`, `[Jobs Recovered %]`, `[Zone Playbook]` | Visual filter `Dim_Scenario[scenario_code]` = optimizer_profit (total 935 lost per day, 13.0% won back); background fx on `[Zone Playbook]` → field value `[Playbook Colour]`; totals off; drillthrough to Zone Detail |
 | Text box | Five recommendations (below) | |
 | Text box | Limitations | |

@@ -288,8 +288,9 @@ MEASURE '_Measures'[Headline Forecast] =
 MEASURE '_Measures'[Headline Optimizer] =
     VAR lost = CALCULATE ( [Econ Lost Jobs vs SQ %], REMOVEFILTERS ( Dim_Scenario ), Dim_Scenario[scenario_code] = "optimizer_profit" )
     VAR up = CALCULATE ( [Contribution Uplift per Day], REMOVEFILTERS ( Dim_Scenario ), Dim_Scenario[scenario_code] = "optimizer_profit" )
-    RETURN "Profit repositioning cuts lost jobs by " & FORMAT ( -lost, "0.0%" ) & " for "
-        & IF ( up >= 0, "+", "-" ) & UNICHAR ( 8377 ) & FORMAT ( ABS ( up ), "#,0" ) & " a day - a service lever, not a profit lever."
+    RETURN "Profit repositioning cuts lost jobs by " & FORMAT ( -lost, "0.0%" ) & " at no measurable cost: "
+        & IF ( up >= 0, "+", "-" ) & UNICHAR ( 8377 ) & FORMAT ( ABS ( up ), "#,0" ) & " a day (95% range "
+        & UNICHAR ( 8722 ) & UNICHAR ( 8377 ) & "366 to +" & UNICHAR ( 8377 ) & "775)."
 MEASURE '_Measures'[Headline Incentives] =
     VAR c = CALCULATE ( [Net Cost per Recovered Job], REMOVEFILTERS ( Dim_Scenario ), Dim_Scenario[scenario_code] = "incentive_60" )
     VAR n = CALCULATE ( [Break-even Bonus], REMOVEFILTERS ( Stress_Cases ), Stress_Cases[stress_case] = "normal" )
